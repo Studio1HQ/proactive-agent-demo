@@ -1,0 +1,24 @@
+{
+  "id": "2026-12-21T17-46-00Z_stale-prs",
+  "routine": "stale-prs",
+  "trigger": {
+    "type": "schedule",
+    "value": "0 8 * * 1"
+  },
+  "started_at": "2026-12-21T17:46:00Z",
+  "duration_s": 87.4,
+  "result": "quiet",
+  "summary": "No PR has been idle for 7+ days; open non-draft PRs #4, #5, and #9 were last updated on 2026-12-17.",
+  "details": "",
+  "outputs": [],
+  "tokens": {
+    "input": 31671,
+    "cached": 0,
+    "output": 1032
+  },
+  "cost_usd": 0.0737,
+  "actions_run_url": "https://github.com/Studio1HQ/proactive-agent-demo/actions/runs/50861337636",
+  "model": "moonshotai/Kimi-K3.1-Pro",
+  "dry_run": false,
+  "error": null
+}
