@@ -1,0 +1,24 @@
+{
+  "id": "2026-12-21T18-20-57Z_morning-brief",
+  "routine": "morning-brief",
+  "trigger": {
+    "type": "schedule",
+    "value": "0 9 * * 1-5"
+  },
+  "started_at": "2026-12-21T18:20:57Z",
+  "duration_s": 151.4,
+  "result": "quiet",
+  "summary": "No PR merges or openings, failed main CI runs, or new issues occurred after 2026-12-18T15:28:51Z; no Daily brief comment was posted.",
+  "details": "Open PRs #4, #5 and #9 all predate the cutoff and remain unchanged. The only main-branch workflow runs since then were Proactive agent runs, not failed CI. Existing agent-created issue #7 remains the Daily brief destination.",
+  "outputs": [],
+  "tokens": {
+    "input": 69617,
+    "cached": 46656,
+    "output": 7519
+  },
+  "cost_usd": 0.1304,
+  "actions_run_url": "https://github.com/Studio1HQ/proactive-agent-demo/actions/runs/50868041892",
+  "model": "moonshotai/Kimi-K3.1-Pro",
+  "dry_run": false,
+  "error": null
+}
