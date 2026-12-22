@@ -1,0 +1,30 @@
+{
+  "id": "2026-12-22T16-18-01Z_morning-brief",
+  "routine": "morning-brief",
+  "trigger": {
+    "type": "schedule",
+    "value": "0 9 * * 1-5"
+  },
+  "started_at": "2026-12-22T16:18:01Z",
+  "duration_s": 145.8,
+  "result": "acted",
+  "summary": "Posted the 2026-12-22 morning brief on Daily brief #7.",
+  "details": "No PRs merged or opened, no failed CI runs on main, and no new issues since the cutoff. Reported three PRs still awaiting review; #4 is oldest at about 5d 15h 43m.",
+  "outputs": [
+    {
+      "kind": "comment",
+      "title": "Morning brief — 2026-12-22",
+      "url": "https://github.com/Studio1HQ/proactive-agent-demo/issues/7#issuecomment-7958509823"
+    }
+  ],
+  "tokens": {
+    "input": 238361,
+    "cached": 207680,
+    "output": 6836
+  },
+  "cost_usd": 0.1713,
+  "actions_run_url": "https://github.com/Studio1HQ/proactive-agent-demo/actions/runs/51107280975",
+  "model": "moonshotai/Kimi-K3.1-Pro",
+  "dry_run": false,
+  "error": null
+}
