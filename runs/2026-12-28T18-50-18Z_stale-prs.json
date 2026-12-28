@@ -1,0 +1,30 @@
+{
+  "id": "2026-12-28T18-50-18Z_stale-prs",
+  "routine": "stale-prs",
+  "trigger": {
+    "type": "schedule",
+    "value": "0 8 * * 1"
+  },
+  "started_at": "2026-12-28T18:50:18Z",
+  "duration_s": 140.4,
+  "result": "acted",
+  "summary": "Commented on stale PR #9; skipped PRs #4 and #5 because their earlier routine comments had no subsequent activity.",
+  "details": "PR #9 is waiting on a failing `test_env_var_sets_file` CI test: https://github.com/Studio1HQ/proactive-agent-demo/actions/runs/50035695093\nPRs #4 and #5 retained their existing next steps and received no duplicate comments.",
+  "outputs": [
+    {
+      "kind": "comment",
+      "title": "PR #9: investigate failing test_env_var_sets_file",
+      "url": "https://github.com/Studio1HQ/proactive-agent-demo/pull/9#issuecomment-8160823889"
+    }
+  ],
+  "tokens": {
+    "input": 352070,
+    "cached": 302208,
+    "output": 6264
+  },
+  "cost_usd": 0.2228,
+  "actions_run_url": "https://github.com/Studio1HQ/proactive-agent-demo/actions/runs/52362020652",
+  "model": "moonshotai/Kimi-K3.1-Pro",
+  "dry_run": false,
+  "error": null
+}
